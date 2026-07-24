@@ -1,0 +1,38 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Python 3.14, SQLAlchemy 2.0, Alembic, SQLite, Click, PyYAML, Pydantic v2, pytest, ruff
+  Project: miniFi - Personal finance health check system (个人财务体检系统)
+  Architecture: Pluggable plugin system with registries for assets, ingestors, analyzers, reporters
+  Testing: TDD with pytest, test isolation via fixtures, no comments in code
+  Config: YAML files with Pydantic v2 validation (model_validate, model_dump)
+  Database: SQLite with SQLAlchemy ORM, Alembic migrations
+  CLI: Click-based commands (minifi doctor, minifi add-asset, minifi list-assets, minifi balances)
+  Rule Engine: Nested YAML paths (e.g., alerts.balance_below), three-tier override
+  Base Currency: CNY, original currency stored immutably
+  Completed Phases: Phase 0-1 (infra), Phase 2 (balance sheet), Phase 3 (UK property), Phase 4 (reports), Phase 5 (cushion), Phase 6 (backfill), Phase 7 (news), Phase 8 (data pipeline), Phase 9 (health analyzers)
+  Current Phase: Phase 10 (fastapi backend)
+  Property Module: UK investment property with valuations, rental P&L, yields
+  Reports: Weekly check, monthly CFO, event alerts
+  Safety Cushion: Multi-currency RMB/GBP monitoring
+  Historical: Batch import, net worth curves, trend analysis
+  News: Portfolio-keyword mapping, relevance scoring, risk briefings
+
+rules:
+  proposal:
+    - Reference design doc: docs/superpowers/specs/2026-07-11-minifi-system-design.md
+    - Reference improvements: docs/superpowers/specs/minifi-design-improvements-v2_1.md
+    - Keep proposals focused on the change scope
+  specs:
+    - Use SHALL/MUST for normative requirements
+    - Use WHEN/THEN format for scenarios
+    - Each scenario must be testable
+  design:
+    - Include code examples
+    - Reference existing patterns
+    - Show project structure
+  tasks:
+    - Group by feature area
+    - Include file paths
+    - Reference spec requirements
+    - Each task should be completable in under 2 hours

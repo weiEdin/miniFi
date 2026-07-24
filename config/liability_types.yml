@@ -1,0 +1,21 @@
+# config/liability_types.yml
+# 3 liability type labels
+
+liability_types:
+  credit_card:
+    name: Credit Card
+    icon: credit-card
+    description: Credit card balances
+    negative: true
+
+  mortgage:
+    name: Mortgage
+    icon: home
+    description: Property mortgage loans
+    negative: true
+
+  loan:
+    name: Loan
+    icon: banknote
+    description: Personal and other loans
+    negative: true

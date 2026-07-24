@@ -1,0 +1,15 @@
+services:
+  backend:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config
+    restart: unless-stopped
+
+  frontend:
+    build: ./web
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: unless-stopped

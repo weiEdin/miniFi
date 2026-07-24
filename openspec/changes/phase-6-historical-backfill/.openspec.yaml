@@ -1,0 +1,4 @@
+name: phase-6-historical-backfill
+description: Batch import historical statements, build net worth trend curves
+schema: spec-driven
+created: 2026-07-12

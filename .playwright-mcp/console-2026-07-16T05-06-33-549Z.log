@@ -1,0 +1,14 @@
+[ 2090611ms] TypeError: e.map is not a function
+    at CW (http://localhost/assets/index-B1J7kou-.js:67:49904)
+    at yo (http://localhost/assets/index-B1J7kou-.js:8:47539)
+    at fc (http://localhost/assets/index-B1J7kou-.js:8:70062)
+    at Oc (http://localhost/assets/index-B1J7kou-.js:8:80324)
+    at Mu (http://localhost/assets/index-B1J7kou-.js:8:115840)
+    at X (http://localhost/assets/index-B1J7kou-.js:8:114903)
+    at ku (http://localhost/assets/index-B1J7kou-.js:8:114741)
+    at _u (http://localhost/assets/index-B1J7kou-.js:8:111588)
+    at ld (http://localhost/assets/index-B1J7kou-.js:8:123295)
+    at id (http://localhost/assets/index-B1J7kou-.js:8:121851)
+[ 2098343ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost/assets/:0
+[ 2098354ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost/favicon.ico:0
+[ 2099335ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost/assets/:0

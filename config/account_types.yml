@@ -1,0 +1,38 @@
+# config/account_types.yml
+# 7 account type definitions, each links to one asset type
+
+account_types:
+  current:
+    name: Current Account
+    asset_type: cash
+    description: Daily banking current accounts
+
+  savings:
+    name: Savings Account
+    asset_type: cash
+    description: Savings accounts
+
+  investment:
+    name: Investment Account
+    asset_type: equity
+    description: Brokerage and investment accounts
+
+  pension:
+    name: Pension Account
+    asset_type: pension
+    description: Pension and retirement accounts
+
+  property:
+    name: Property
+    asset_type: real_estate
+    description: Real estate property (tracks market value and mortgage)
+
+  insurance:
+    name: Insurance Policy
+    asset_type: null
+    description: Insurance policies
+
+  commodity:
+    name: Commodity Holding
+    asset_type: commodity
+    description: Physical commodity holdings

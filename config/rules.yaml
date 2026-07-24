@@ -1,0 +1,111 @@
+alerts:
+  balance_below:
+    acct_barclays: 300
+    acct_chase: 500
+    acct_cmb: 50000
+  change_threshold_pct: 20
+  stale_days:
+    acct_barclays: 7
+    acct_cmb: 14
+    default: 30
+cushion:
+  gbp:
+    barclays_min: 300
+    chase_buffer: 500
+  rmb:
+    monthly_expenses: 15000
+    target_months: 6
+dimensions:
+  alerts:
+  - default_value: 300
+    description: Minimum balance alert threshold
+    related_analyzer: alerts
+    rule_id: alerts.balance_below
+    rule_type: threshold
+    scope: account
+    unit: currency
+  - default_value: 100
+    description: Critical balance alert threshold
+    related_analyzer: alerts
+    rule_id: alerts.balance_critical
+    rule_type: threshold
+    scope: account
+    unit: currency
+  concentration:
+  - default_value: 30
+    description: Green threshold for concentration ratio (percent)
+    related_analyzer: concentration
+    rule_id: concentration_green
+    rule_type: threshold
+    scope: global
+    unit: percent
+  - default_value: 75
+    description: Yellow threshold for concentration ratio (percent)
+    related_analyzer: concentration
+    rule_id: concentration_yellow
+    rule_type: threshold
+    scope: global
+    unit: percent
+  debt:
+  - default_value: 30
+    description: Green threshold for debt-to-asset ratio (percent)
+    related_analyzer: debt
+    rule_id: debt_green
+    rule_type: threshold
+    scope: global
+    unit: percent
+  - default_value: 50
+    description: Yellow threshold for debt-to-asset ratio (percent)
+    related_analyzer: debt
+    rule_id: debt_yellow
+    rule_type: threshold
+    scope: global
+    unit: percent
+  liquidity:
+  - default_value: 100
+    description: Test rule
+    related_analyzer: liquidity
+    rule_id: test_threshold
+    rule_type: threshold
+    scope: account
+    unit: currency
+  staleness:
+  - default_value: 7
+    description: Maximum days before data is considered stale
+    related_analyzer: staleness
+    rule_id: staleness_days
+    rule_type: staleness
+    scope: global
+    unit: days
+  - default_value: 30
+    description: Yellow threshold for staleness
+    related_analyzer: staleness
+    rule_id: staleness_days_yellow
+    rule_type: staleness
+    scope: global
+    unit: days
+stress:
+  currency_shock_pct:
+  - 5
+  - 10
+  void_months:
+  - 1
+  - 2
+  - 3
+transfer_matching:
+  enabled: true
+  rules:
+  - auto_match: true
+    conditions:
+      amount_tolerance_percent: 5
+      currency_match: true
+      owner_match: true
+      time_window_hours: 24
+    name: same_owner_same_currency
+  - auto_match: false
+    conditions:
+      currency_match: false
+      fx_rate_deviation_percent: 10
+      owner_match: true
+      time_window_hours: 48
+    name: cross_currency_transfer

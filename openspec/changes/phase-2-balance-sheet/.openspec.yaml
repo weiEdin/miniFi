@@ -1,0 +1,4 @@
+name: phase-2-balance-sheet
+description: Balance sheet construction through manual input with extensible parser architecture
+schema: spec-driven
+created: 2026-07-12

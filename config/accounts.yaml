@@ -1,0 +1,66 @@
+accounts:
+- account_type: current
+  asset_type: cash
+  country: GB
+  currency: GBP
+  domain: UK_OPERATIONS
+  id: acct_barclays
+  ingest:
+    method: document
+    parser: csv_generic
+  institution: Barclays
+  name: Barclays Current Account
+  role: PAYMENT_HUB
+  rules:
+    alerts:
+      balance_below: 300
+      balance_critical: 100
+    balance_below: 400.0
+    staleness_days: 7
+- account_type: current
+  asset_type: cash
+  country: GB
+  currency: GBP
+  domain: UK_OPERATIONS
+  id: acct_chase
+  ingest:
+    method: document
+    parser: csv_generic
+  institution: Chase
+  name: Chase Current Account
+  role: LIQUIDITY_BUFFER
+  rules:
+    alerts:
+      balance_below: 500
+      buffer_months: 2
+- account_type: current
+  asset_type: cash
+  country: CN
+  currency: CNY
+  domain: CHINA_LIVING
+  id: acct_cmb
+  ingest:
+    method: document
+    parser: csv_generic
+  institution: 招商银行
+  name: 招商银行
+  role: LIVING_RESERVE
+  rules:
+    alerts:
+      balance_below: 50000
+      staleness_days: 14
+- account_type: property
+  asset_type: property
+  currency: GBP
+  domain: UK_INVESTMENTS
+  id: prop_uk_1
+  name: UK Rental Property
+  property_config:
+    address: 123 Example St, London
+    bedrooms: 2
+    letting_agent_pct: 10
+    monthly_rent: 1500
+    mortgage_balance: 250000
+    mortgage_rate: 4.5
+  role: INVESTMENT_PROPERTY
+owner: wei

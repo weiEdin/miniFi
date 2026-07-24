@@ -1,0 +1,45 @@
+# config/asset_types.yml
+# 7 asset type labels (no groups)
+
+asset_types:
+  cash:
+    name: Cash
+    icon: banknote
+    description: Cash deposits and savings
+    negative: false
+
+  equity:
+    name: Equity
+    icon: trending-up
+    description: Stocks and shares
+    negative: false
+
+  fixed_income:
+    name: Fixed Income
+    icon: bar-chart
+    description: Bonds and certificates of deposit
+    negative: false
+
+  real_estate:
+    name: Real Estate
+    icon: home
+    description: Real estate holdings
+    negative: false
+
+  pension:
+    name: Pension
+    icon: piggy-bank
+    description: Pension funds
+    negative: false
+
+  commodity:
+    name: Commodity
+    icon: gem
+    description: Gold, silver, and other commodities
+    negative: false
+
+  alternative:
+    name: Alternative
+    icon: star
+    description: Sneakers, art, crypto, and other alternatives
+    negative: false

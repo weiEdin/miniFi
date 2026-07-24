@@ -1,0 +1,23 @@
+{
+  "importPreview": "导入预览",
+  "records": "条记录",
+  "dateColumn": "日期",
+  "descriptionColumn": "描述",
+  "amountColumn": "金额",
+  "categoryColumn": "类别",
+  "moreRows": "... 还有 {{count}} 行",
+  "confirmImport": "确认导入",
+  "manualEntry": "手动录入",
+  "assetTypeLabel": "资产类型",
+  "assetName": "资产名称",
+  "valueLabel": "价值",
+  "currencyLabel": "货币",
+  "saveEntry": "保存录入",
+  "dragDropCsvPdf": "拖拽 CSV/PDF 到此处",
+  "or": "或",
+  "browseFiles": "浏览文件",
+  "importHistory": "导入历史",
+  "noImportHistory": "暂无导入历史",
+  "success": "成功",
+  "failed": "失败"
+}

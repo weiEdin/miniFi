@@ -1,0 +1,23 @@
+{
+  "importPreview": "Import Preview",
+  "records": "records",
+  "dateColumn": "Date",
+  "descriptionColumn": "Description",
+  "amountColumn": "Amount",
+  "categoryColumn": "Category",
+  "moreRows": "... and {{count}} more rows",
+  "confirmImport": "Confirm Import",
+  "manualEntry": "Manual Entry",
+  "assetTypeLabel": "Asset Type",
+  "assetName": "Asset Name",
+  "valueLabel": "Value",
+  "currencyLabel": "Currency",
+  "saveEntry": "Save Entry",
+  "dragDropCsvPdf": "Drag & Drop CSV/PDF here",
+  "or": "or",
+  "browseFiles": "Browse Files",
+  "importHistory": "Import History",
+  "noImportHistory": "No import history",
+  "success": "success",
+  "failed": "failed"
+}

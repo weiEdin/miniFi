@@ -1,0 +1,39 @@
+# config/accounts.yml
+# Concrete account definitions
+
+accounts:
+  acc_barclay_current:
+    name: Barclay Current Account
+    account_type: current
+    asset_type: cash
+    institution: Barclay
+    currency: GBP
+    balance: 0
+    is_active: true
+
+  acc_barclay_savings:
+    name: Barclay Savings
+    account_type: savings
+    asset_type: cash
+    institution: Barclay
+    currency: GBP
+    balance: 5000
+    is_active: true
+
+  acc_aviva_pension:
+    name: Aviva Pension
+    account_type: pension
+    asset_type: pension
+    institution: Aviva
+    currency: GBP
+    balance: 25000
+    is_active: true
+
+  acc_mortgage:
+    name: Barclay Mortgage
+    account_type: mortgage
+    asset_type: liability
+    institution: Barclay
+    currency: GBP
+    balance: -150000
+    is_active: true

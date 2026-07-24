@@ -1,0 +1,73 @@
+# config/asset_types.yaml
+# Asset type taxonomy for miniFi
+# Each asset_type belongs to a group used for frontend tab grouping
+
+asset_types:
+  cash:
+    name: Cash
+    group: cash
+    description: Cash deposits
+  fund:
+    name: Fund
+    group: investment
+    description: Mutual funds
+  equity:
+    name: Equity
+    group: investment
+    description: Stocks
+  etf:
+    name: ETF
+    group: investment
+    description: Exchange-traded funds
+  bond:
+    name: Bond
+    group: investment
+    description: Bonds
+  property_value:
+    name: Property Value
+    group: property
+    description: Real estate value
+  insurance_value:
+    name: Insurance Value
+    group: insurance
+    description: Insurance cash value
+  pension_total:
+    name: Pension Total
+    group: investment
+    description: Pension total value
+  brokerage_total:
+    name: Brokerage Total
+    group: investment
+    description: Brokerage account total
+  mortgage:
+    name: Mortgage
+    group: liability
+    description: Mortgage balance
+    negative: true
+  credit_card_balance:
+    name: Credit Card Balance
+    group: liability
+    description: Credit card debt
+    negative: true
+
+groups:
+  cash:
+    name: Cash
+    icon: banknote
+    order: 1
+  investment:
+    name: Investments
+    icon: trending-up
+    order: 2
+  property:
+    name: Property
+    icon: home
+    order: 3
+  insurance:
+    name: Insurance
+    icon: shield
+    order: 4
+  liability:
+    name: Liabilities
+    icon: credit-card
+    order: 5

@@ -1,0 +1,50 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - link "MiniFi" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f1e7]:
+        - link [ref=f1e8] [cursor=pointer]:
+          - /url: /
+          - button "Dashboard" [ref=f1e9]
+        - link [ref=f1e10] [cursor=pointer]:
+          - /url: /assets
+          - button "Assets" [ref=f1e11]
+        - link [ref=f1e12] [cursor=pointer]:
+          - /url: /accounts
+          - button "Accounts" [ref=f1e13]
+        - link [ref=f1e14] [cursor=pointer]:
+          - /url: /rules
+          - button "Rules" [ref=f1e15]
+        - link [ref=f1e16] [cursor=pointer]:
+          - /url: /reports
+          - button "Reports" [ref=f1e17]
+        - link [ref=f1e18] [cursor=pointer]:
+          - /url: /settings
+          - button "Settings" [ref=f1e19]
+  - main [ref=f1e20]:
+    - generic [ref=f1e71]:
+      - generic [ref=f1e72]:
+        - button "← Back" [ref=f1e73]
+        - heading "Test Savings" [level=1] [ref=f1e74]
+      - generic [ref=f1e75]:
+        - generic [ref=f1e76]: Account Info
+        - generic [ref=f1e79]:
+          - generic [ref=f1e80]:
+            - generic [ref=f1e81]: Balance
+            - generic [ref=f1e82]: £0.00
+          - generic [ref=f1e83]:
+            - generic [ref=f1e84]: Currency
+            - generic [ref=f1e85]: GBP
+          - generic [ref=f1e86]: Domain
+          - generic [ref=f1e88]:
+            - generic [ref=f1e89]: Assets
+            - generic [ref=f1e90]: "0"
+      - generic [ref=f1e91]:
+        - generic [ref=f1e92]:
+          - generic [ref=f1e93]: Assets
+          - button "+ Add Asset" [ref=f1e94]
+        - paragraph [ref=f1e97]: No assets yet
+      - generic [ref=f1e98]:
+        - button "Edit Account" [ref=f1e99]
+        - button "Deactivate" [ref=f1e100]

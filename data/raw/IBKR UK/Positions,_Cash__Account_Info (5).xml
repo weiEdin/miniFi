@@ -1,0 +1,15 @@
+<FlexQueryResponse queryName="Positions, Cash  Account Info" type="AF">
+<FlexStatements count="1">
+<FlexStatement accountId="U24146016" fromDate="20260717" toDate="20260717" period="LastBusinessDay" whenGenerated="20260720;114002">
+<AccountInformation accountId="U24146016" acctAlias="uk isa" name="wei cao" accountType="Individual" currency="GBP" customerType="IRA-Individual Savings Account/UK" accountCapabilities="Cash" dateOpened="20260404" tradingPermissions="Stocks,Warrants,Forex" primaryEmail="godsent_knight@hotmail.com" />
+<CashReport>
+<CashReportCurrency accountId="U24146016" currency="GBP" endingCash="745.320635072" endingCashSec="0" endingCashCom="0" endingCashIBUKL="745.320635072" startingCash="745.320635072" startingCashSec="0" startingCashCom="0" startingCashIBUKL="745.320635072" />
+<CashReportCurrency accountId="U24146016" currency="USD" endingCash="0" endingCashSec="0" endingCashCom="0" endingCashIBUKL="0" startingCash="0" startingCashSec="0" startingCashCom="0" startingCashIBUKL="0" />
+</CashReport>
+<OpenPositions>
+<OpenPosition accountId="U24146016" symbol="VUAG" description="VANG S&amp;P500 USDA" position="67" currency="GBP" costBasisMoney="7029.8331" positionValue="7190.44" fifoPnlUnrealized="160.6069" assetCategory="STK" />
+<OpenPosition accountId="U24146016" symbol="IWDA" description="ISHARES CORE MSCI WORLD" position="118" currency="USD" costBasisMoney="16574.29778" positionValue="16852.76" fifoPnlUnrealized="278.46222" assetCategory="STK" />
+</OpenPositions>
+</FlexStatement>
+</FlexStatements>
+</FlexQueryResponse>

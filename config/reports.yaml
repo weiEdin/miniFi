@@ -1,0 +1,13 @@
+templates:
+  - id: weekly_checkup
+    name: Weekly Health Checkup
+    sections:
+      - id: sec_completeness
+        title: Data Completeness
+        analyzer_id: analyzer_staleness
+      - id: sec_liquidity
+        title: Liquidity Health
+        analyzer_id: analyzer_liquidity
+      - id: sec_all
+        title: Overall Health
+        analyzer_id: analyzer_all

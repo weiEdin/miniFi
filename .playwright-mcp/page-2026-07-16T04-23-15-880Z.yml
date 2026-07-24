@@ -1,0 +1,33 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - link "MiniFi" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f2e7]:
+        - button [ref=f2e8]:
+          - link "Dashboard" [ref=f2e9] [cursor=pointer]:
+            - /url: /
+        - button [ref=f2e10]:
+          - link "Assets" [active] [ref=f2e11] [cursor=pointer]:
+            - /url: /assets
+        - button [ref=f2e12]:
+          - link "Rules" [ref=f2e13] [cursor=pointer]:
+            - /url: /rules
+        - button [ref=f2e14]:
+          - link "Reports" [ref=f2e15] [cursor=pointer]:
+            - /url: /reports
+        - button [ref=f2e16]:
+          - link "Settings" [ref=f2e17] [cursor=pointer]:
+            - /url: /settings
+  - main [ref=f2e18]:
+    - generic [ref=f2e93]:
+      - generic [ref=f2e94]:
+        - heading "Assets" [level=1] [ref=f2e95]
+        - button "+ Add Account" [ref=f2e96]
+      - generic [ref=f2e97]:
+        - tablist [ref=f2e98]:
+          - tab "Cash" [selected] [ref=f2e99]
+          - tab "Investment" [ref=f2e100]
+          - tab "Property" [ref=f2e101]
+          - tab "Liability" [ref=f2e102]
+        - tabpanel

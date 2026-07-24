@@ -1,0 +1,25 @@
+- generic [ref=f5e3]:
+  - banner [ref=f5e4]:
+    - generic [ref=f5e5]:
+      - link "MiniFi" [ref=f5e6] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f5e7]:
+        - link [ref=f5e8] [cursor=pointer]:
+          - /url: /
+          - button "Dashboard" [ref=f5e9]
+        - link [ref=f5e10] [cursor=pointer]:
+          - /url: /assets
+          - button "Assets" [ref=f5e11]
+        - link [ref=f5e12] [cursor=pointer]:
+          - /url: /accounts
+          - button "Accounts" [ref=f5e13]
+        - link [ref=f5e14] [cursor=pointer]:
+          - /url: /rules
+          - button "Rules" [ref=f5e15]
+        - link [ref=f5e16] [cursor=pointer]:
+          - /url: /reports
+          - button "Reports" [ref=f5e17]
+        - link [ref=f5e18] [cursor=pointer]:
+          - /url: /settings
+          - button "Settings" [ref=f5e19]
+  - main [ref=f5e20]

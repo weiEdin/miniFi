@@ -1,0 +1,115 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - link "MiniFi" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f2e7]:
+        - button [ref=f2e8]:
+          - link "Dashboard" [ref=f2e9] [cursor=pointer]:
+            - /url: /
+        - button [ref=f2e10]:
+          - link "Assets" [ref=f2e11] [cursor=pointer]:
+            - /url: /assets
+        - button [ref=f2e12]:
+          - link "Rules" [ref=f2e13] [cursor=pointer]:
+            - /url: /rules
+        - button [ref=f2e14]:
+          - link "Reports" [ref=f2e15] [cursor=pointer]:
+            - /url: /reports
+        - button [ref=f2e16]:
+          - link "Settings" [active] [ref=f2e17] [cursor=pointer]:
+            - /url: /settings
+  - main [ref=f2e18]:
+    - generic [ref=f2e358]:
+      - heading "Settings" [level=1] [ref=f2e359]
+      - generic [ref=f2e360]:
+        - generic [ref=f2e361]: Settings
+        - generic [ref=f2e363]:
+          - generic [ref=f2e364]:
+            - generic [ref=f2e365]:
+              - generic [ref=f2e366]: alerts.balance_below
+              - generic [ref=f2e367]: Minimum balance alert threshold
+            - generic [ref=f2e368]:
+              - spinbutton [ref=f2e369]: "300"
+              - generic [ref=f2e370]: currency
+              - button "Save" [ref=f2e371]
+          - generic [ref=f2e372]:
+            - generic [ref=f2e373]:
+              - generic [ref=f2e374]: alerts.balance_critical
+              - generic [ref=f2e375]: Critical balance alert threshold
+            - generic [ref=f2e376]:
+              - spinbutton [ref=f2e377]: "100"
+              - generic [ref=f2e378]: currency
+              - button "Save" [ref=f2e379]
+          - generic [ref=f2e380]:
+            - generic [ref=f2e381]:
+              - generic [ref=f2e382]: concentration_green
+              - generic [ref=f2e383]: Green threshold for concentration ratio (percent)
+            - generic [ref=f2e384]:
+              - spinbutton [ref=f2e385]: "30"
+              - generic [ref=f2e386]: percent
+              - button "Save" [ref=f2e387]
+          - generic [ref=f2e388]:
+            - generic [ref=f2e389]:
+              - generic [ref=f2e390]: concentration_yellow
+              - generic [ref=f2e391]: Yellow threshold for concentration ratio (percent)
+            - generic [ref=f2e392]:
+              - spinbutton [ref=f2e393]: "75"
+              - generic [ref=f2e394]: percent
+              - button "Save" [ref=f2e395]
+          - generic [ref=f2e396]:
+            - generic [ref=f2e397]:
+              - generic [ref=f2e398]: debt_green
+              - generic [ref=f2e399]: Green threshold for debt-to-asset ratio (percent)
+            - generic [ref=f2e400]:
+              - spinbutton [ref=f2e401]: "30"
+              - generic [ref=f2e402]: percent
+              - button "Save" [ref=f2e403]
+          - generic [ref=f2e404]:
+            - generic [ref=f2e405]:
+              - generic [ref=f2e406]: debt_yellow
+              - generic [ref=f2e407]: Yellow threshold for debt-to-asset ratio (percent)
+            - generic [ref=f2e408]:
+              - spinbutton [ref=f2e409]: "50"
+              - generic [ref=f2e410]: percent
+              - button "Save" [ref=f2e411]
+          - generic [ref=f2e412]:
+            - generic [ref=f2e413]:
+              - generic [ref=f2e414]: green_months
+              - generic [ref=f2e415]: Months of expenses covered by liquid assets
+            - generic [ref=f2e416]:
+              - spinbutton [ref=f2e417]: "6"
+              - generic [ref=f2e418]: months
+              - button "Save" [ref=f2e419]
+          - generic [ref=f2e420]:
+            - generic [ref=f2e421]:
+              - generic [ref=f2e422]: yellow_months
+              - generic [ref=f2e423]: Yellow threshold for liquidity months
+            - generic [ref=f2e424]:
+              - spinbutton [ref=f2e425]: "3"
+              - generic [ref=f2e426]: months
+              - button "Save" [ref=f2e427]
+          - generic [ref=f2e428]:
+            - generic [ref=f2e429]:
+              - generic [ref=f2e430]: test_threshold
+              - generic [ref=f2e431]: Test rule
+            - generic [ref=f2e432]:
+              - spinbutton [ref=f2e433]: "100"
+              - generic [ref=f2e434]: currency
+              - button "Save" [ref=f2e435]
+          - generic [ref=f2e436]:
+            - generic [ref=f2e437]:
+              - generic [ref=f2e438]: staleness_days
+              - generic [ref=f2e439]: Maximum days before data is considered stale
+            - generic [ref=f2e440]:
+              - spinbutton [ref=f2e441]: "7"
+              - generic [ref=f2e442]: days
+              - button "Save" [ref=f2e443]
+          - generic [ref=f2e444]:
+            - generic [ref=f2e445]:
+              - generic [ref=f2e446]: staleness_days_yellow
+              - generic [ref=f2e447]: Yellow threshold for staleness
+            - generic [ref=f2e448]:
+              - spinbutton [ref=f2e449]: "30"
+              - generic [ref=f2e450]: days
+              - button "Save" [ref=f2e451]

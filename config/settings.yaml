@@ -1,0 +1,25 @@
+base_currency: CNY
+fx_provider: frankfurter
+health_score:
+  status_weights:
+    green: 85.0
+    red: 20.0
+    yellow: 55.0
+  weights:
+    action: 0.15
+    cashflow: 0.15
+    concentration: 0.15
+    debt: 0.15
+    liquidity: 0.25
+    staleness: 0.15
+preferred_language: zh
+supported_currencies:
+- CNY
+- USD
+- GBP
+- EUR
+- JPY
+- HKD
+transfer_matching:
+  enabled: true
+  rules: []

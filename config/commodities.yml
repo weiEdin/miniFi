@@ -1,0 +1,24 @@
+# config/commodities.yml
+# 3 commodity definitions with current prices
+
+commodities:
+  gold:
+    name: Gold
+    unit: oz
+    current_price: 2350
+    currency: USD
+    description: Gold bullion
+
+  silver:
+    name: Silver
+    unit: oz
+    current_price: 28
+    currency: USD
+    description: Silver bullion
+
+  platinum:
+    name: Platinum
+    unit: oz
+    current_price: 950
+    currency: USD
+    description: Platinum bullion
